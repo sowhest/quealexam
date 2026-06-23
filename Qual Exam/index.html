@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная моделей</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+    <h1>Главная</h1>
+    <div class="grid">
+        <div class="card">
+            <model-viewer src="models/стул.glb" auto-rotate camera-controls interaction-prompt="none"></model-viewer>
+            <h3>Стул</h3>
+            <div class="btns">
+                <a href="model.html?id=1">Просмотр</a>
+                <a href="models/стул.glb" download>Скачать</a>
+            </div>
+        </div>
+        
+        <div class="card">
+            <model-viewer src="models/стол.glb" auto-rotate camera-controls interaction-prompt="none"></model-viewer>
+            <h3>Стол</h3>
+            <div class="btns">
+                <a href="model.html?id=2">Просмотр</a>
+                <a href="models/стол.glb" download>Скачать</a>
+            </div>
+        </div>
+        
+        <div class="card">
+            <model-viewer src="models/кп11.glb" auto-rotate camera-controls interaction-prompt="none"></model-viewer>
+            <h3>кп11</h3>
+            <div class="btns">
+                <a href="model.html?id=3">Просмотр</a>
+                <a href="models/кп11.glb" download>Скачать</a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
